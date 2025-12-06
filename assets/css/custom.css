@@ -53,7 +53,7 @@ p {
   font-size: 1rem;
   margin-bottom: 1em;
   letter-spacing: 0.2px;
-  color: #333;
+  color: #e5f508;
 }
 
 button {
@@ -240,3 +240,146 @@ ul.custom-ul li::before {
     transform: scale(1.01);
     transition: 0.2s ease;
 }
+
+/* Fade-in animacija sekcijoms */
+.fade-section {
+  opacity: 0;
+  animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Socialinių ikonų bounce animacija */
+.social-links a {
+  display: inline-block;
+  animation: bounce 1.5s infinite alternate;
+}
+
+@keyframes bounce {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-12px);
+  }
+}
+
+.main-menu a {
+  display: inline-block;
+  animation: bounce 1.5s infinite alternate;
+}
+
+.pulsing-dots {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.pulsing-dots span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #0d6efd;
+  display: inline-block;
+  transform: scale(0.6);
+  animation: pulse 1s infinite ease-in-out;
+}
+
+/* stagger pagal index */
+.pulsing-dots span:nth-child(2) { animation-delay: 0.15s; }
+.pulsing-dots span:nth-child(3) { animation-delay: 0.30s; }
+
+@keyframes pulse {
+  0%   { transform: scale(0.6); opacity: 0.5; }
+  50%  { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(0.6); opacity: 0.5; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Fade-in sekcijos */
+  .fade-section {
+    animation: none;
+    opacity: 1;
+  }
+
+  /* Socialinių ikonų ir meniu bounce animacija */
+  .social-links a,
+  .main-menu a {
+    animation: none;
+    transform: none;
+  }
+
+  /* Pulsuojantys taškai */
+  .pulsing-dots span {
+    animation: none;
+    transform: none;
+  }
+}
+
+.services {
+  background: linear-gradient(-45deg, #ff6b6b, #f7d794, #1dd1a1, #5f27cd);
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease infinite;
+}
+
+.services .section-title p {
+  color: #1dd1a1 !important;
+}
+
+.about {
+  position: relative;
+  min-height: 300px;
+  background-color: #f0f0f0;
+}
+
+/* Kvadratas su sukimusi ir plūduriuojantis */
+.about .square {
+  width: 30px;
+  height: 30px;
+  background-color: #ff6b6b;
+  position: absolute;
+  top: 50px;
+  left: 50px;
+  z-index: 10;
+
+  animation: floatRotate 3s ease-in-out infinite alternate;
+}
+
+/* Apskritimas plūduriuojantis */
+.about .circle {
+  width: 40px;
+  height: 40px;
+  background-color: #1dd1a1;
+  border-radius: 50%;
+  position: absolute;
+  top: 150px;
+  left: 48px;
+  z-index: 10;
+
+  animation: float 4s ease-in-out infinite alternate;
+}
+
+/* Animacija kvadratui (plūduriavimas + sukimasis) */
+@keyframes floatRotate {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(-20px) rotate(360deg);
+  }
+}
+
+/* Animacija apskritimui (tik plūduriavimas) */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-25px);
+  }
+}
+
