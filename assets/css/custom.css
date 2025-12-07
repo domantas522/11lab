@@ -383,3 +383,120 @@ ul.custom-ul li::before {
   }
 }
 
+.contact .creation {
+    background: linear-gradient(45deg, #ff00ff, #00ffff, #ffff00);
+    background-size: 400% 400%;
+    animation: neonShift 6s ease infinite;
+    padding: 20px;
+    border-bottom: 4px solid #ff00ff;
+    box-shadow: 0 0 25px #ff00ff, 0 0 35px #00ffff;
+}
+
+.contact .creation .contact-form input,
+.contact .creation .contact-form textarea,
+.contact .creation .contact-form select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: #f9f9f9;
+  transition: 0.25s ease;
+}
+
+/* Fokusavimo efektas */
+.contact .creation .contact-form input:focus,
+.contact .creation .contact-form textarea:focus {
+  border-color: #4d91dd;
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(77,145,221,0.4);
+  outline: none;
+}
+
+/* Slider (range) dizainas */
+.contact .creation .contact-form input[type="range"] {
+  accent-color: purple;
+  cursor: pointer;
+}
+
+/* Submit mygtukas — naudojamas tavo custom stilius */
+.contact .creation .contact-form button {
+  align-self: start;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+/* Rezultatų dėžutės stiliai */
+#rezultatai > div {
+    background-color: #e8f4fc; /* Šviesiai mėlynas fonas */
+    border: 2px solid #3498db; /* Mėlynas remelis */
+    border-radius: 8px; /* Apvalūs kampai */
+    padding: 20px; /* Vidinis tarpas */
+    margin-top: 20px; /* Atstumas nuo formos */
+    color: #333333
+}
+
+/* Pavadinimas */
+#rezultatai h3 {
+    color: #000000; /* Tamsi spalva */
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Eilutės su duomenimis */
+#rezultatai p {
+    background-color: white; /* Baltas fonas eilutėms */
+    padding: 8px 12px;
+    margin: 6px 0;
+    border-radius: 4px;
+    border-left: 3px solid #3498db; /* Mėlyna linija kairėje */
+    color: #333333
+}
+
+/* Klaidų stiliai */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 14px;
+    margin-top: 5px;
+    display: none;
+}
+
+.error {
+    border: 2px solid #dc3545 !important;
+}
+
+.success {
+    border: 2px solid #28a745 !important;
+}
+/* Submit mygtuko stiliai */
+.contact-form button[type="submit"] {
+    padding: 12px 24px;
+    background-color: #cccccc;
+    color: #666666;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: not-allowed;
+    opacity: 0.7;
+    transition: all 0.3s ease;
+    margin-top: 20px;
+}
+
+.contact-form button[type="submit"]:not(:disabled) {
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    opacity: 1;
+}
+
+.contact-form button[type="submit"]:not(:disabled):hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}

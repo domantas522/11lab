@@ -40,6 +40,8 @@
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
   <link href="assets/css/custom.css" rel="stylesheet">
+
+
   <!-- =======================================================
   * Template Name: Style
   * Template URL: https://bootstrapmade.com/style-bootstrap-portfolio-template/
@@ -48,6 +50,8 @@
   * License: https://bootstrapmade.com/license/
   ======================================================== -->
 </head>
+
+
 
 <body class="index-page">
 
@@ -603,7 +607,6 @@
     Jūsų naršyklė nepalaiko audio elemento.
 </audio>
 
-      <section id="services">
     <table class="services-table">
         <thead>
             <tr>
@@ -637,7 +640,6 @@
             </tr>
         </tbody>
     </table>
-</section>
 
 
 <div class="video-grid">
@@ -1290,6 +1292,72 @@
         <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
       </div><!-- End Section Title -->
 
+      <div class="creation">
+    <form class="contact-form">
+      <!-- Vardas -->
+      <div class="form-group">
+        <label for="vardas">Vardas:</label>
+        <input type="text" id="vardas" name="vardas" placeholder="Įveskite vardą" required>
+        <div class="error-message" id="vardas-error"></div>
+      </div>
+
+      <!-- Pavardė -->
+      <div class="form-group">
+        <label for="pavarde">Pavardė:</label>
+        <input type="text" id="pavarde" name="pavarde" placeholder="Įveskite pavardę" required>
+        <div class="error-message" id="pavarde-error"></div>
+      </div>
+
+      <!-- El. paštas -->
+      <div class="form-group">
+        <label for="email">El. paštas:</label>
+        <input type="email" id="email" name="email" placeholder="pvz.: vardas@pastas.lt" required>
+        <div class="error-message" id="email-error"></div>
+      </div>
+
+      <!-- Telefonas -->
+      <div class="form-group">
+        <label for="telefonas">Telefono numeris:</label>
+        <input type="tel" id="telefonas" name="telefonas" placeholder="+370 XXXXXXX" required>
+      </div>
+
+      <!-- Adresas -->
+      <div class="form-group">
+        <label for="adresas">Adresas:</label>
+        <input type="text" id="adresas" name="adresas" placeholder="Gatvė, namas, miestas">
+      </div>
+
+      <!-- Vertinimo klausimai -->
+      <h3>Vertinimo klausimai (1–10):</h3>
+
+      <div class="form-group">
+        <label for="klausimas1">1. Kaip vertinate mūsų paslaugas?</label>
+        <input type="range" id="klausimas1" name="klausimas1" min="1" max="10" value="5">
+        <span id="rangeValue1">5</span>/10
+      </div>
+
+      <div class="form-group">
+        <label for="klausimas2">2. Kaip vertinate mūsų darbuotojų bendravimą?</label>
+        <input type="range" id="klausimas2" name="klausimas2" min="1" max="10" value="5">
+        <span id="rangeValue2">5</span>/10
+      </div>
+
+      <div class="form-group">
+        <label for="klausimas3">3. Kaip tikėtina, kad rekomenduosite mus kitiems?</label>
+        <input type="range" id="klausimas3" name="klausimas3" min="1" max="10" value="5">
+        <span id="rangeValue3">5</span>/10
+      </div>
+
+      <!-- Submit mygtukas -->
+      <button type="submit">Submit</button>
+    </form>
+
+  <div id="rezultatai"></div>
+  
+</div>
+
+
+
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
         <div class="row g-4 g-lg-5">
@@ -1418,7 +1486,9 @@
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
   <!-- Main JS File -->
+    <script src="assets/js/custom.js"></script>
   <script src="assets/js/main.js"></script>
+ 
 
 </body>
 
